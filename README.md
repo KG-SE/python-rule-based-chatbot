@@ -127,4 +127,4 @@ Feel free to connect with me on LinkedIn and explore my other projects on GitHub
 
 **Kashan Ghori**
 
-Software Engineering | Frontend Development | Python Learner
+Software Engineer | Frontend Developer | Python Learner
